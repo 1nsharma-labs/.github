@@ -50,7 +50,7 @@
 * [**1nsharma/SLASH**](https://github.com/1nsharma/SLASH) — Turn URLs, Repositories &amp; Digital Systems into One Unified Intelligence Graph.
 * [**1nsharma/mcp-forge**](https://github.com/1nsharma/mcp-forge) — Zero-bloat CLI converting any OpenAPI 3.0/3.1 spec into a runnable TypeScript MCP server.
 * [**dukaanmitra-ai/Dukaanmitra.in**](https://dukaanmitra-ai.github.io/Dukaanmitra.in/) — WhatsApp-first business rails &amp; AI Munim portal for Indian SMBs.
-* [**1nsharma/mowglai**](https://github.com/1nsharma/mowglai) — AI-native web &amp; digital engineering frontend platform.
+* [**dukaanmitra-ai/dukaanmitra-studio**](https://github.com/dukaanmitra-ai/dukaanmitra-studio) — Standalone AI-native web &amp; digital engineering studio (rebranded &amp; detached from legacy fork).
 
 ---
 
